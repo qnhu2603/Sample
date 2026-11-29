@@ -25,5 +25,4 @@ data.to_sql(
     name='payment_report',
     schema='bronze',
     if_exists='replace',
-    con=engine
-)
+    con=engine)
